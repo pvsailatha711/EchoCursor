@@ -1,0 +1,2 @@
+"""EchoCursor - Core modules"""
+
