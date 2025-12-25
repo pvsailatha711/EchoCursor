@@ -1,6 +1,6 @@
 # EchoCursor - Usage Examples
 
-## 📝 Real-World Usage Examples
+##  Real-World Usage Examples
 
 ### Example 1: Writing an Email
 
@@ -258,7 +258,7 @@ how to fix Python import error in Windows
 
 ---
 
-## 🎯 Voice Command Examples
+##  Voice Command Examples
 
 ### Punctuation Commands
 
@@ -303,7 +303,7 @@ how to fix Python import error in Windows
 
 ---
 
-## 💡 Pro Tips
+##  Pro Tips
 
 ### Tip 1: Speak Naturally
 Don't over-enunciate. Speak as you normally would in conversation.
@@ -337,7 +337,7 @@ If you code a lot, enable developer mode for better code dictation.
 
 ---
 
-## 🚫 What NOT to Use It For
+##  What NOT to Use It For
 
 ### Not Ideal For:
 1. **Passwords**: Security risk, use keyboard
@@ -351,7 +351,7 @@ If you code a lot, enable developer mode for better code dictation.
 
 ---
 
-## 📊 Productivity Scenarios
+##  Productivity Scenarios
 
 ### Scenario A: Content Writer
 **Usage:** 70% voice, 30% keyboard
@@ -383,7 +383,7 @@ If you code a lot, enable developer mode for better code dictation.
 
 ---
 
-## 🎓 Learning Curve
+##  Learning Curve
 
 ### Week 1: Getting Started
 - Learn basic activation (hotkey)
@@ -407,5 +407,5 @@ If you code a lot, enable developer mode for better code dictation.
 
 ---
 
-**EchoCursor Examples** - Real-world usage for maximum productivity 🚀
+**EchoCursor Examples** - Real-world usage for maximum productivity 
 

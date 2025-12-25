@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [1.0.0] - 2025-12-21
 
-### 🎉 Initial Release
+###  Initial Release
 
 #### Core Features
 - **Cursor-Aware Widget**: Floating microphone appears at exact cursor position
@@ -107,5 +107,5 @@ We welcome contributions! Areas where help is appreciated:
 
 ---
 
-**EchoCursor** - Making voice typing natural and cursor-aware 🎤✨
+**EchoCursor** - Making voice typing natural and cursor-aware 
 

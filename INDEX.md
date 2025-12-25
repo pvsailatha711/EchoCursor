@@ -4,7 +4,7 @@ Welcome to **EchoCursor**! This index helps you navigate all project documentati
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 **New to EchoCursor? Start here:**
 
@@ -15,7 +15,7 @@ Welcome to **EchoCursor**! This index helps you navigate all project documentati
 
 ---
 
-## 📚 User Documentation
+##  User Documentation
 
 ### Getting Started
 - **[README.md](README.md)** - Complete overview, features, and installation
@@ -32,7 +32,7 @@ Welcome to **EchoCursor**! This index helps you navigate all project documentati
 
 ---
 
-## 🛠️ Developer Documentation
+##  Developer Documentation
 
 ### Architecture & Design
 - **[ARCHITECTURE.md](ARCHITECTURE.md)** - Technical architecture and design
@@ -44,7 +44,7 @@ Welcome to **EchoCursor**! This index helps you navigate all project documentati
 
 ---
 
-## 📂 Project Files
+##  Project Files
 
 ### Core Application
 ```
@@ -55,16 +55,16 @@ requirements.txt           Python dependencies
 ### Source Code Modules
 ```
 src/
-├── __init__.py           Package initialization
-├── audio_recorder.py     Audio capture and processing
-├── transcription_engine.py  Speech-to-text conversion
-├── cursor_tracker.py     Cursor position tracking
-├── floating_widget.py    Animated floating UI widget
-├── hotkey_manager.py     Global hotkey handling
-├── text_inserter.py      Text insertion at cursor
-├── voice_commands.py     Voice command processing
-├── config_manager.py     Configuration management
-└── settings_window.py    Settings GUI
+ __init__.py           Package initialization
+ audio_recorder.py     Audio capture and processing
+ transcription_engine.py  Speech-to-text conversion
+ cursor_tracker.py     Cursor position tracking
+ floating_widget.py    Animated floating UI widget
+ hotkey_manager.py     Global hotkey handling
+ text_inserter.py      Text insertion at cursor
+ voice_commands.py     Voice command processing
+ config_manager.py     Configuration management
+ settings_window.py    Settings GUI
 ```
 
 ### Utility Scripts
@@ -94,7 +94,7 @@ LICENSE                  MIT License
 
 ---
 
-## 🎯 Documentation by Role
+##  Documentation by Role
 
 ### For End Users
 1. Start: [README.md](README.md)
@@ -116,7 +116,7 @@ LICENSE                  MIT License
 
 ---
 
-## 📖 Documentation by Topic
+##  Documentation by Topic
 
 ### Installation & Setup
 - [README.md - Installation](README.md#installation)
@@ -153,7 +153,7 @@ LICENSE                  MIT License
 
 ---
 
-## 🔍 Find What You Need
+##  Find What You Need
 
 ### Common Questions
 
@@ -180,7 +180,7 @@ LICENSE                  MIT License
 
 ---
 
-## 📊 Documentation Statistics
+##  Documentation Statistics
 
 ### Coverage
 - **Total Documentation Files**: 11
@@ -190,17 +190,17 @@ LICENSE                  MIT License
 - **Examples**: 50+
 
 ### Quality
-- ✅ User-friendly language
-- ✅ Step-by-step guides
-- ✅ Real-world examples
-- ✅ Technical depth
-- ✅ Troubleshooting coverage
-- ✅ Visual aids
-- ✅ Cross-referenced
+-  User-friendly language
+-  Step-by-step guides
+-  Real-world examples
+-  Technical depth
+-  Troubleshooting coverage
+-  Visual aids
+-  Cross-referenced
 
 ---
 
-## 🎓 Learning Path
+##  Learning Path
 
 ### Beginner Path (30 minutes)
 1. Read [README.md](README.md) overview (5 min)
@@ -231,7 +231,7 @@ LICENSE                  MIT License
 
 ---
 
-## 🗺️ Navigation Tips
+##  Navigation Tips
 
 ### Reading Order for Different Goals
 
@@ -257,7 +257,7 @@ SHOWCASE.md → FEATURES.md → demo.py → ARCHITECTURE.md
 
 ---
 
-## 📱 Quick Reference
+##  Quick Reference
 
 ### Essential Commands
 ```bash
@@ -290,7 +290,7 @@ Ctrl+V              Paste transcribed text
 
 ---
 
-## 🔗 External Resources
+##  External Resources
 
 ### Dependencies Documentation
 - [Python](https://docs.python.org/)
@@ -308,7 +308,7 @@ Ctrl+V              Paste transcribed text
 
 ---
 
-## 📞 Getting Help
+##  Getting Help
 
 ### Self-Help Resources
 1. Check [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
@@ -323,7 +323,7 @@ Ctrl+V              Paste transcribed text
 
 ---
 
-## ✅ Documentation Checklist
+##  Documentation Checklist
 
 Use this to track your learning:
 
@@ -353,7 +353,7 @@ Use this to track your learning:
 
 ---
 
-## 🎯 Next Steps
+##  Next Steps
 
 **After reading this index:**
 
@@ -364,7 +364,7 @@ Use this to track your learning:
 
 ---
 
-**Welcome to EchoCursor!** 🎤✨
+**Welcome to EchoCursor!** 
 
 *Your comprehensive guide to cursor-aware voice typing*
 

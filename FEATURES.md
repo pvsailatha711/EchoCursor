@@ -1,6 +1,6 @@
 # EchoCursor - Complete Feature List
 
-## 🎯 Core Features
+##  Core Features
 
 ### 1. **Cursor-Aware Transcription**
 - Floating microphone widget appears at exact cursor position
@@ -23,7 +23,7 @@
 
 ---
 
-## ✨ Unique Smart Features
+##  Unique Smart Features
 
 ### 4. **Voice Command Editing**
 Real-time editing without keyboard:
@@ -47,7 +47,7 @@ Automatic intelligent punctuation:
   - "semicolon" → ;
   - "quote" → "
 
-### 6. **Developer Mode** 🚀
+### 6. **Developer Mode** 
 Special mode for dictating code:
 
 **Code Patterns:**
@@ -80,7 +80,7 @@ Special mode for dictating code:
 
 ---
 
-## 🎨 Visual & Customization
+##  Visual & Customization
 
 ### 8. **Beautiful Floating Widget**
 - Animated microphone icon
@@ -109,7 +109,7 @@ Full control over behavior:
 
 ---
 
-## 🔧 Technical Features
+##  Technical Features
 
 ### 11. **Advanced Audio Processing**
 - Automatic silence detection
@@ -139,17 +139,17 @@ Choose accuracy vs speed:
 
 ---
 
-## 🎯 Workflow Features
+##  Workflow Features
 
 ### 15. **Universal Application Support**
 Works seamlessly with:
-- ✅ Notepad, Word, Google Docs
-- ✅ VS Code, PyCharm, any IDE
-- ✅ Chrome, Firefox, Edge browsers
-- ✅ Slack, Discord, Teams chat apps
-- ✅ Email clients
-- ✅ Command line terminals
-- ✅ Any application with text input
+-  Notepad, Word, Google Docs
+-  VS Code, PyCharm, any IDE
+-  Chrome, Firefox, Edge browsers
+-  Slack, Discord, Teams chat apps
+-  Email clients
+-  Command line terminals
+-  Any application with text input
 
 ### 16. **Smart Text Insertion**
 - Respects existing formatting
@@ -159,7 +159,7 @@ Works seamlessly with:
 
 ---
 
-## 🔒 Privacy & Security
+##  Privacy & Security
 
 ### 17. **Complete Privacy**
 - Local processing by default
@@ -176,7 +176,7 @@ Works seamlessly with:
 
 ---
 
-## 📊 User Experience
+##  User Experience
 
 ### 19. **Informative UI**
 - Real-time status updates
@@ -194,7 +194,7 @@ Works seamlessly with:
 
 ---
 
-## 🚀 Performance Features
+##  Performance Features
 
 ### 21. **Optimized Processing**
 - Efficient CPU usage
@@ -212,7 +212,7 @@ Works seamlessly with:
 
 ---
 
-## 📈 Future Roadmap
+##  Future Roadmap
 
 Potential upcoming features:
 - [ ] Cloud transcription option (Azure/Google)
@@ -228,7 +228,7 @@ Potential upcoming features:
 
 ---
 
-## 🏆 What Makes EchoCursor Unique?
+##  What Makes EchoCursor Unique?
 
 Unlike other transcription tools:
 
@@ -243,5 +243,5 @@ Unlike other transcription tools:
 
 ---
 
-**EchoCursor: Your Voice, Your Cursor, Your Way** 🎤✨
+**EchoCursor: Your Voice, Your Cursor, Your Way** 
 

@@ -1,10 +1,10 @@
 # Contributing to EchoCursor
 
-First off, thank you for considering contributing to EchoCursor! 🎉
+First off, thank you for considering contributing to EchoCursor! 
 
 It's people like you that make EchoCursor such a great tool. We welcome contributions from everyone, whether you're fixing a typo, adding a feature, or improving documentation.
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Code of Conduct](#code-of-conduct)
 - [How Can I Contribute?](#how-can-i-contribute)
@@ -17,7 +17,7 @@ It's people like you that make EchoCursor such a great tool. We welcome contribu
 
 ---
 
-## 📜 Code of Conduct
+##  Code of Conduct
 
 ### Our Pledge
 
@@ -39,7 +39,7 @@ We are committed to providing a welcoming and inspiring community for all. Pleas
 
 ---
 
-## 🤝 How Can I Contribute?
+##  How Can I Contribute?
 
 ### Reporting Bugs
 
@@ -117,7 +117,7 @@ We welcome code contributions! Here's how to get started:
 
 ---
 
-## 🛠️ Development Setup
+##  Development Setup
 
 ### Prerequisites
 
@@ -175,7 +175,7 @@ python echocursor.py
 
 ---
 
-## 📝 Coding Standards
+##  Coding Standards
 
 ### Python Style Guide
 
@@ -268,7 +268,7 @@ def function_name(param1: type, param2: type) -> return_type:
 
 ---
 
-## 💬 Commit Guidelines
+##  Commit Guidelines
 
 ### Commit Message Format
 
@@ -318,7 +318,7 @@ Fixes #456
 
 ---
 
-## 🔀 Pull Request Process
+##  Pull Request Process
 
 ### Before Submitting
 
@@ -391,7 +391,7 @@ Closes #(issue number)
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 ### Running Tests
 
@@ -442,7 +442,7 @@ class TestTranscription(unittest.TestCase):
 
 ---
 
-## 📚 Documentation
+##  Documentation
 
 ### Documentation Types
 
@@ -470,7 +470,7 @@ class TestTranscription(unittest.TestCase):
 
 ---
 
-## 🏆 Recognition
+##  Recognition
 
 Contributors will be recognized in:
 - README.md contributors section
@@ -479,7 +479,7 @@ Contributors will be recognized in:
 
 ---
 
-## 📞 Getting Help
+##  Getting Help
 
 **Need help?**
 - Check existing documentation
@@ -494,7 +494,7 @@ Contributors will be recognized in:
 
 ---
 
-## 🎯 Priority Areas
+##  Priority Areas
 
 **We especially welcome contributions in:**
 - Cross-platform testing (Mac, Linux)
@@ -507,13 +507,13 @@ Contributors will be recognized in:
 
 ---
 
-## 📄 License
+##  License
 
 By contributing, you agree that your contributions will be licensed under the MIT License.
 
 ---
 
-**Thank you for contributing to EchoCursor!** 🎤✨
+**Thank you for contributing to EchoCursor!** 
 
 Your contributions make this project better for everyone.
 

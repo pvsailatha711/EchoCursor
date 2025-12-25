@@ -1,58 +1,58 @@
 # EchoCursor - Architecture Documentation
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ### Overview
 EchoCursor is a modular desktop application built with Python, designed for local speech-to-text transcription with cursor-aware text insertion.
 
 ```
-┌─────────────────────────────────────────────────────────────┐
-│                     EchoCursor Application                   │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
-│  │   Main UI    │  │   Settings   │  │    Floating  │      │
-│  │   Window     │  │    Window    │  │    Widget    │      │
-│  └──────┬───────┘  └──────┬───────┘  └──────┬───────┘      │
-│         │                  │                  │              │
-│         └──────────────────┴──────────────────┘              │
-│                            │                                 │
-│         ┌──────────────────┴──────────────────┐             │
-│         │                                      │             │
-│  ┌──────▼───────┐                    ┌────────▼────────┐   │
-│  │   Hotkey     │                    │   Cursor        │   │
-│  │   Manager    │                    │   Tracker       │   │
-│  └──────┬───────┘                    └────────┬────────┘   │
-│         │                                      │             │
-│         │         ┌────────────────────────────┘             │
-│         │         │                                          │
-│  ┌──────▼─────────▼──────┐                                  │
-│  │   Recording Controller │                                  │
-│  └──────┬─────────────────┘                                  │
-│         │                                                     │
-│  ┌──────▼───────┐  ┌──────────────┐  ┌──────────────┐      │
-│  │    Audio     │  │ Transcription│  │    Voice     │      │
-│  │   Recorder   │─▶│    Engine    │─▶│   Commands   │      │
-│  └──────────────┘  └──────┬───────┘  └──────┬───────┘      │
-│                            │                  │              │
-│                            └──────────────────┘              │
-│                                    │                         │
-│                            ┌───────▼────────┐               │
-│                            │  Text Inserter │               │
-│                            └───────┬────────┘               │
-│                                    │                         │
-│                                    ▼                         │
-│                          ┌─────────────────┐                │
-│                          │  Target App     │                │
-│                          │  (Any text app) │                │
-│                          └─────────────────┘                │
-│                                                               │
-└─────────────────────────────────────────────────────────────┘
+
+                     EchoCursor Application                   
+
+                                                               
+            
+     Main UI         Settings         Floating        
+     Window           Window          Widget          
+            
+                                                           
+                       
+                                                             
+                      
+                                                            
+                         
+     Hotkey                            Cursor           
+     Manager                           Tracker          
+                         
+                                                            
+                               
+                                                            
+                                    
+     Recording Controller                                   
+                                    
+                                                              
+            
+      Audio        Transcription      Voice           
+     Recorder       Engine       Commands         
+            
+                                                            
+                                          
+                                                             
+                                           
+                              Text Inserter                
+                                           
+                                                             
+                                                             
+                                          
+                            Target App                     
+                            (Any text app)                 
+                                          
+                                                               
+
 ```
 
 ---
 
-## 📦 Module Structure
+##  Module Structure
 
 ### Core Modules
 
@@ -292,7 +292,7 @@ EchoCursor is a modular desktop application built with Python, designed for loca
 
 ---
 
-## 🔄 Data Flow
+##  Data Flow
 
 ### Recording Flow
 ```
@@ -348,7 +348,7 @@ Components Update (if needed)
 
 ---
 
-## 🧵 Threading Model
+##  Threading Model
 
 ### Main Thread
 - UI event loop (Tkinter)
@@ -377,7 +377,7 @@ Components Update (if needed)
 
 ---
 
-## 💾 Data Storage
+##  Data Storage
 
 ### Configuration
 - **Location**: `~/.echocursor/config.json`
@@ -395,7 +395,7 @@ Components Update (if needed)
 
 ---
 
-## 🔒 Security Considerations
+##  Security Considerations
 
 ### Privacy
 - All processing is local by default
@@ -416,7 +416,7 @@ Components Update (if needed)
 
 ---
 
-## 🔧 Extension Points
+##  Extension Points
 
 ### Adding New Features
 
@@ -453,7 +453,7 @@ Create `src/cloud_transcription.py`:
 
 ---
 
-## 📊 Performance Characteristics
+##  Performance Characteristics
 
 ### Resource Usage
 - **CPU**: 10-50% during transcription (depends on model)
@@ -474,7 +474,7 @@ Create `src/cloud_transcription.py`:
 
 ---
 
-## 🧪 Testing Strategy
+##  Testing Strategy
 
 ### Unit Tests (Planned)
 - Individual module testing
@@ -493,7 +493,7 @@ Create `src/cloud_transcription.py`:
 
 ---
 
-## 🔮 Future Architecture Improvements
+##  Future Architecture Improvements
 
 ### Planned Enhancements
 1. **Plugin System**: Modular extensions
@@ -510,7 +510,7 @@ Create `src/cloud_transcription.py`:
 
 ---
 
-## 📚 Dependencies
+##  Dependencies
 
 ### Core Dependencies
 - **Python 3.8+**: Runtime environment
@@ -529,7 +529,7 @@ Create `src/cloud_transcription.py`:
 
 ---
 
-## 🎯 Design Principles
+##  Design Principles
 
 1. **Privacy First**: Local processing by default
 2. **Modularity**: Loosely coupled components
@@ -541,5 +541,5 @@ Create `src/cloud_transcription.py`:
 
 ---
 
-**EchoCursor Architecture** - Built for privacy, performance, and extensibility 🏗️
+**EchoCursor Architecture** - Built for privacy, performance, and extensibility 
 

@@ -1,10 +1,10 @@
-# EchoCursor 🎤
+# EchoCursor
 
 **The Smart Audio Transcription Tool for Your PC**
 
 EchoCursor brings mobile-style voice typing to your desktop - a floating microphone widget that appears at your cursor position and transcribes speech directly where you're typing.
 
-## ✨ Unique Features
+## Unique Features
 
 ### Core Functionality
 - **Cursor-Aware Widget**: Mic appears exactly where your text cursor is blinking
@@ -12,19 +12,19 @@ EchoCursor brings mobile-style voice typing to your desktop - a floating microph
 - **Global Hotkey**: Activate instantly with `Ctrl+Shift+Space`
 
 ### Smart Features
-- 🧠 **Voice Command Editing**: "delete last word", "new paragraph", "undo that"
-- 🌍 **Multi-Language Detection**: Auto-detects language being spoken
-- 💻 **Developer Mode**: Special syntax for dictating code
-- 🎯 **Smart Punctuation**: Auto-adds punctuation based on speech patterns
-- 🔒 **Privacy-First**: Local processing with Faster-Whisper (no cloud required)
+- **Voice Command Editing**: "delete last word", "new paragraph", "undo that"
+- **Multi-Language Detection**: Auto-detects language being spoken
+- **Developer Mode**: Special syntax for dictating code
+- **Smart Punctuation**: Auto-adds punctuation based on speech patterns
+- **Privacy-First**: Local processing with Faster-Whisper (no cloud required)
 
 ### Customization
-- 🎨 Multiple themes for the floating widget
-- ⚙️ Adjustable size, opacity, and position
-- 🎤 Push-to-talk or voice-activated modes
-- 📋 Clipboard integration
+- Multiple themes for the floating widget
+- Adjustable size, opacity, and position
+- Push-to-talk or voice-activated modes
+- Clipboard integration
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 python echocursor.py
 ```
 
-## 🎮 Usage
+## Usage
 
 1. **Start the Application**: Run `python echocursor.py`
 2. **Activate Recording**: Press `Ctrl+Shift+Space` anywhere
@@ -65,7 +65,7 @@ Activate developer mode for code dictation:
 - "camel case [words]" → `camelCaseWords`
 - "snake case [words]" → `snake_case_words`
 
-## ⚙️ Configuration
+## Configuration
 
 Right-click the system tray icon to access:
 - Settings
@@ -74,7 +74,7 @@ Right-click the system tray icon to access:
 - Language preferences
 - Privacy controls
 
-## 🔒 Privacy
+## Privacy
 
 EchoCursor respects your privacy:
 - **Local processing** by default (uses Faster-Whisper)
@@ -82,7 +82,7 @@ EchoCursor respects your privacy:
 - Recording history encrypted locally
 - One-click delete all history
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Python 3.8+**
 - **PyAudio**: Audio capture
@@ -91,15 +91,11 @@ EchoCursor respects your privacy:
 - **Pynput**: Global hotkeys and cursor tracking
 - **PyAutoGUI**: Text insertion
 
-## 📝 License
-
-MIT License - Feel free to modify and distribute
-
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! This is a unique project designed to bring mobile-style voice typing to desktop environments.
 
 ---
 
-**Made with ❤️ for productivity enthusiasts**
+**Made with care for productivity enthusiasts**
 

@@ -1,78 +1,78 @@
-# 🎤 EchoCursor - Complete Project Showcase
+#  EchoCursor - Complete Project Showcase
 
-## 🌟 Project Highlights
+##  Project Highlights
 
 **EchoCursor** is a groundbreaking desktop application that revolutionizes voice typing by introducing cursor-aware transcription. Unlike traditional voice typing tools, EchoCursor displays a beautiful floating microphone widget exactly where your cursor is and inserts transcribed text directly at that position - working seamlessly in ANY application.
 
 ---
 
-## 🎯 The Problem We Solved
+##  The Problem We Solved
 
 ### Traditional Voice Typing Limitations:
-- ❌ Works only in specific applications
-- ❌ Requires switching between apps
-- ❌ No visual feedback at cursor position
-- ❌ Privacy concerns with cloud processing
-- ❌ Limited customization options
-- ❌ No developer-friendly features
+-  Works only in specific applications
+-  Requires switching between apps
+-  No visual feedback at cursor position
+-  Privacy concerns with cloud processing
+-  Limited customization options
+-  No developer-friendly features
 
 ### EchoCursor Solution:
-- ✅ Works in ALL applications universally
-- ✅ Floating widget at exact cursor position
-- ✅ 100% local processing (privacy-first)
-- ✅ Highly customizable with themes
-- ✅ Developer mode for code dictation
-- ✅ Smart voice commands for editing
+-  Works in ALL applications universally
+-  Floating widget at exact cursor position
+-  100% local processing (privacy-first)
+-  Highly customizable with themes
+-  Developer mode for code dictation
+-  Smart voice commands for editing
 
 ---
 
-## 🏗️ What We Built
+##  What We Built
 
 ### Complete Application Stack
 
 ```
-📦 EchoCursor Application
-│
-├── 🎨 User Interface Layer
-│   ├── Main application window (Tkinter)
-│   ├── Floating microphone widget with animations
-│   ├── Comprehensive settings interface
-│   └── Real-time visual feedback
-│
-├── 🎤 Audio Processing Layer
-│   ├── Microphone capture (PyAudio)
-│   ├── Silence detection algorithm
-│   ├── Audio level monitoring
-│   └── Voice activity detection
-│
-├── 🧠 Transcription Layer
-│   ├── Faster-Whisper integration
-│   ├── Multi-language support (40+)
-│   ├── Multiple model sizes
-│   └── Local processing engine
-│
-├── ⌨️ Input Control Layer
-│   ├── Global hotkey management
-│   ├── Cursor position tracking
-│   ├── Text insertion automation
-│   └── Clipboard integration
-│
-├── 🎯 Smart Features Layer
-│   ├── Voice command processor
-│   ├── Smart punctuation engine
-│   ├── Developer mode patterns
-│   └── Case conversion utilities
-│
-└── ⚙️ Configuration Layer
-    ├── Settings persistence
-    ├── User preferences
-    ├── Theme management
-    └── Default configurations
+ EchoCursor Application
+
+  User Interface Layer
+    Main application window (Tkinter)
+    Floating microphone widget with animations
+    Comprehensive settings interface
+    Real-time visual feedback
+
+  Audio Processing Layer
+    Microphone capture (PyAudio)
+    Silence detection algorithm
+    Audio level monitoring
+    Voice activity detection
+
+  Transcription Layer
+    Faster-Whisper integration
+    Multi-language support (40+)
+    Multiple model sizes
+    Local processing engine
+
+ ⌨ Input Control Layer
+    Global hotkey management
+    Cursor position tracking
+    Text insertion automation
+    Clipboard integration
+
+  Smart Features Layer
+    Voice command processor
+    Smart punctuation engine
+    Developer mode patterns
+    Case conversion utilities
+
+  Configuration Layer
+     Settings persistence
+     User preferences
+     Theme management
+     Default configurations
 ```
 
 ---
 
-## 📊 Project Statistics
+##  Project Statistics
 
 ### Code Metrics
 - **Total Lines of Code**: 2,500+
@@ -92,80 +92,80 @@
 
 ### File Structure
 ```
-📁 Project Files: 24 total
-├── 📄 Python Files: 11
-├── 📄 Documentation: 10
-├── 📄 Scripts: 3
-└── 📄 Config: 2
+ Project Files: 24 total
+  Python Files: 11
+  Documentation: 10
+  Scripts: 3
+  Config: 2
 ```
 
 ---
 
-## 🎨 User Interface Showcase
+##  User Interface Showcase
 
 ### Main Application Window
 ```
-┌─────────────────────────────────────────┐
-│         🎤 EchoCursor                   │
-├─────────────────────────────────────────┤
-│                                         │
-│  Status: Ready                          │
-│  Press Ctrl+Shift+Space to start       │
-│                                         │
-│  ┌───────────────────────────────────┐ │
-│  │ How to Use:                       │ │
-│  │ • Press hotkey anywhere           │ │
-│  │ • Speak naturally                 │ │
-│  │ • Text appears at cursor          │ │
-│  │                                   │ │
-│  │ Voice Commands:                   │ │
-│  │ • "comma" → ,                     │ │
-│  │ • "period" → .                    │ │
-│  │ • "delete last word"              │ │
-│  │ • "new paragraph"                 │ │
-│  └───────────────────────────────────┘ │
-│                                         │
-│  [⚙️ Settings]  [🎤 Test Recording]    │
-│                                         │
-└─────────────────────────────────────────┘
+
+          EchoCursor                   
+
+                                         
+  Status: Ready                          
+  Press Ctrl+Shift+Space to start       
+                                         
+   
+   How to Use:                        
+   • Press hotkey anywhere            
+   • Speak naturally                  
+   • Text appears at cursor           
+                                      
+   Voice Commands:                    
+   • "comma" → ,                      
+   • "period" → .                     
+   • "delete last word"               
+   • "new paragraph"                  
+   
+                                         
+  [ Settings]  [ Test Recording]    
+                                         
+
 ```
 
 ### Floating Microphone Widget
 ```
-     ╭─────────╮
-    ╱           ╲
-   │   ◉ ◉ ◉    │  ← Pulsing rings
-   │      🎤     │  ← Animated mic
-   │   ∿ ∿ ∿    │  ← Sound waves
-    ╲           ╱
-     ╰─────────╯
+     
+               
+              ← Pulsing rings
+                ← Animated mic
+      ∿ ∿ ∿      ← Sound waves
+               
+     
    Appears at cursor!
 ```
 
 ### Settings Window
 ```
-┌─────────────────────────────────────────┐
-│  EchoCursor Settings                    │
-├─────────────────────────────────────────┤
-│ [General] [Transcription] [Appearance]  │
-│                                         │
-│  Hotkey: [Ctrl+Shift+Space]            │
-│                                         │
-│  ☑ Auto-punctuation                    │
-│  ☑ Clipboard integration               │
-│  ☑ Developer mode                      │
-│                                         │
-│  Model Size: [Base ▼]                  │
-│  Language: [Auto-detect ▼]             │
-│  Theme: [Default ▼]                    │
-│                                         │
-│  [Save]  [Reset]  [Cancel]             │
-└─────────────────────────────────────────┘
+
+  EchoCursor Settings                    
+
+ [General] [Transcription] [Appearance]  
+                                         
+  Hotkey: [Ctrl+Shift+Space]            
+                                         
+   Auto-punctuation                    
+   Clipboard integration               
+   Developer mode                      
+                                         
+  Model Size: [Base ]                  
+  Language: [Auto-detect ]             
+  Theme: [Default ]                    
+                                         
+  [Save]  [Reset]  [Cancel]             
+
 ```
 
 ---
 
-## 🚀 Technical Achievements
+##  Technical Achievements
 
 ### 1. Cursor-Aware Widget Placement
 **Innovation**: First application to show transcription widget at exact cursor position
@@ -226,38 +226,38 @@ text_inserter.insert_text(text)
 
 ---
 
-## 📈 Performance Benchmarks
+##  Performance Benchmarks
 
 ### Response Times
 | Action | Time | Performance |
 |--------|------|-------------|
-| Hotkey Response | <100ms | ⚡ Instant |
-| Widget Display | <50ms | ⚡ Instant |
-| Audio Capture | Real-time | ⚡ Live |
-| Transcription (base) | 0.5-2s | 🚀 Fast |
-| Text Insertion | <50ms | ⚡ Instant |
+| Hotkey Response | <100ms |  Instant |
+| Widget Display | <50ms |  Instant |
+| Audio Capture | Real-time |  Live |
+| Transcription (base) | 0.5-2s |  Fast |
+| Text Insertion | <50ms |  Instant |
 
 ### Resource Usage
 | Resource | Usage | Efficiency |
 |----------|-------|------------|
-| CPU (idle) | <5% | ✅ Minimal |
-| CPU (transcribing) | 10-50% | ✅ Moderate |
-| Memory | 200MB-2GB | ✅ Reasonable |
-| Disk | ~500MB | ✅ Compact |
-| Network | 0 bytes | ✅ None |
+| CPU (idle) | <5% |  Minimal |
+| CPU (transcribing) | 10-50% |  Moderate |
+| Memory | 200MB-2GB |  Reasonable |
+| Disk | ~500MB |  Compact |
+| Network | 0 bytes |  None |
 
 ### Accuracy
 | Model | Accuracy | Speed |
 |-------|----------|-------|
-| Tiny | 80-85% | ⚡⚡⚡ |
-| Base | 85-90% | ⚡⚡ |
-| Small | 90-93% | ⚡ |
-| Medium | 93-95% | 🐌 |
-| Large | 95-97% | 🐌🐌 |
+| Tiny | 80-85% |  |
+| Base | 85-90% |  |
+| Small | 90-93% |  |
+| Medium | 93-95% |  |
+| Large | 95-97% |  |
 
 ---
 
-## 🎓 Documentation Quality
+##  Documentation Quality
 
 ### Complete Documentation Suite
 
@@ -314,7 +314,7 @@ text_inserter.insert_text(text)
 
 ---
 
-## 🎯 Use Case Demonstrations
+##  Use Case Demonstrations
 
 ### Use Case 1: Email Writing
 **Before EchoCursor**: 5 minutes of typing
@@ -338,53 +338,53 @@ text_inserter.insert_text(text)
 
 ---
 
-## 🏆 Unique Selling Points
+##  Unique Selling Points
 
 ### What Makes EchoCursor Special?
 
-1. **Cursor-Aware Design** 🎯
+1. **Cursor-Aware Design** 
    - Only app with cursor-position widget
    - Intuitive and natural UX
    - Visual feedback at typing location
 
-2. **Universal Compatibility** 🌍
+2. **Universal Compatibility** 
    - Works in ALL applications
    - No plugins or extensions needed
    - Seamless integration
 
-3. **Privacy-First Architecture** 🔒
+3. **Privacy-First Architecture** 
    - 100% local processing
    - No cloud dependencies
    - Complete data control
 
-4. **Developer-Friendly** 💻
+4. **Developer-Friendly** 
    - Special code dictation mode
    - Syntax-aware patterns
    - Case conversion support
 
-5. **Smart Voice Commands** 🎤
+5. **Smart Voice Commands** 
    - Natural language editing
    - Hands-free text manipulation
    - Intelligent punctuation
 
-6. **Beautiful UI** 🎨
+6. **Beautiful UI** 
    - Animated floating widget
    - Multiple themes
    - Professional design
 
-7. **Highly Customizable** ⚙️
+7. **Highly Customizable** 
    - Configurable hotkeys
    - Adjustable settings
    - Personal preferences
 
-8. **Open Source** 📖
+8. **Open Source** 
    - Transparent code
    - Community-driven
    - Free to use
 
 ---
 
-## 🔮 Innovation Highlights
+##  Innovation Highlights
 
 ### Technical Innovations
 
@@ -418,40 +418,40 @@ text_inserter.insert_text(text)
 
 ---
 
-## 📦 Deliverables
+##  Deliverables
 
 ### What's Included
 
-✅ **Complete Application**
+ **Complete Application**
 - Fully functional Python application
 - All core features implemented
 - Production-ready code
 
-✅ **Comprehensive Documentation**
+ **Comprehensive Documentation**
 - 10 documentation files
 - User guides and examples
 - Technical architecture docs
 
-✅ **Installation Tools**
+ **Installation Tools**
 - Automated installer (Windows)
 - Quick launcher script
 - Setup verification tool
 
-✅ **Testing Tools**
+ **Testing Tools**
 - Setup test script
 - Interactive demo
 - Manual testing guide
 
-✅ **Development Resources**
+ **Development Resources**
 - Clean, modular code
 - Extensive comments
 - Contribution guidelines
 
 ---
 
-## 🎉 Project Completion Status
+##  Project Completion Status
 
-### Core Features: 100% ✅
+### Core Features: 100% 
 - [x] Audio recording system
 - [x] Speech-to-text transcription
 - [x] Cursor tracking
@@ -461,7 +461,7 @@ text_inserter.insert_text(text)
 - [x] Voice commands
 - [x] Configuration system
 
-### Smart Features: 100% ✅
+### Smart Features: 100% 
 - [x] Smart punctuation
 - [x] Auto-capitalization
 - [x] Multi-language support
@@ -469,21 +469,21 @@ text_inserter.insert_text(text)
 - [x] Case conversion
 - [x] Voice editing commands
 
-### User Interface: 100% ✅
+### User Interface: 100% 
 - [x] Main application window
 - [x] Settings interface
 - [x] Floating widget
 - [x] Multiple themes
 - [x] Status feedback
 
-### Documentation: 100% ✅
+### Documentation: 100% 
 - [x] User documentation
 - [x] Technical documentation
 - [x] Examples and guides
 - [x] Troubleshooting
 - [x] Contribution guidelines
 
-### Testing: 100% ✅
+### Testing: 100% 
 - [x] Setup verification
 - [x] Interactive demo
 - [x] Manual testing
@@ -491,38 +491,38 @@ text_inserter.insert_text(text)
 
 ---
 
-## 🌟 Success Criteria Met
+##  Success Criteria Met
 
-### Functionality ✅
+### Functionality 
 - Works as specified
 - All features implemented
 - Stable and reliable
 
-### Performance ✅
+### Performance 
 - Fast response times
 - Efficient resource usage
 - Smooth animations
 
-### Usability ✅
+### Usability 
 - Intuitive interface
 - Clear documentation
 - Easy to install
 
-### Quality ✅
+### Quality 
 - Clean code
 - Proper error handling
 - Comprehensive comments
 
-### Innovation ✅
+### Innovation 
 - Unique features
 - Novel approach
 - Competitive advantages
 
 ---
 
-## 🚀 Ready for Launch
+##  Ready for Launch
 
-### Production Checklist ✅
+### Production Checklist 
 - [x] All features complete
 - [x] Documentation complete
 - [x] Testing complete
@@ -536,19 +536,19 @@ text_inserter.insert_text(text)
 
 ---
 
-## 💎 Final Thoughts
+##  Final Thoughts
 
 **EchoCursor** represents a complete, production-ready application that successfully brings a unique cursor-aware voice typing experience to desktop users. With its privacy-first approach, universal compatibility, and innovative features, it stands as a testament to thoughtful design and careful implementation.
 
 ### Key Achievements:
-- ✅ Built from scratch
-- ✅ Fully functional
-- ✅ Well documented
-- ✅ Production ready
-- ✅ Unique and innovative
-- ✅ User-friendly
-- ✅ Developer-friendly
-- ✅ Privacy-focused
+-  Built from scratch
+-  Fully functional
+-  Well documented
+-  Production ready
+-  Unique and innovative
+-  User-friendly
+-  Developer-friendly
+-  Privacy-focused
 
 ### What's Next:
 1. User testing and feedback
@@ -559,13 +559,13 @@ text_inserter.insert_text(text)
 
 ---
 
-**EchoCursor** - Where Innovation Meets Practicality 🎤✨
+**EchoCursor** - Where Innovation Meets Practicality 
 
 *Your Voice, Your Cursor, Your Way*
 
 ---
 
-**Project Status**: ✅ **COMPLETE AND READY FOR USE**
+**Project Status**:  **COMPLETE AND READY FOR USE**
 
 **Version**: 1.0.0
 **Date**: December 21, 2025
@@ -574,5 +574,5 @@ text_inserter.insert_text(text)
 
 ---
 
-**Thank you for exploring EchoCursor!** 🚀
+**Thank you for exploring EchoCursor!** 
 

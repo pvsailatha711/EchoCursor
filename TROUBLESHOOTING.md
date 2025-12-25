@@ -1,6 +1,6 @@
 # EchoCursor - Troubleshooting Guide
 
-## 🔧 Installation Issues
+##  Installation Issues
 
 ### Problem: "Python is not recognized"
 **Solution:**
@@ -46,7 +46,7 @@ pip install pyaudio
 
 ---
 
-## 🎤 Microphone Issues
+##  Microphone Issues
 
 ### Problem: "No audio input devices found"
 **Windows:**
@@ -87,7 +87,7 @@ aplay test.wav
 
 ---
 
-## ⌨️ Hotkey Issues
+## ⌨ Hotkey Issues
 
 ### Problem: "Hotkey doesn't work"
 **Solutions:**
@@ -112,7 +112,7 @@ aplay test.wav
 
 ---
 
-## 📝 Transcription Issues
+##  Transcription Issues
 
 ### Problem: "Model download stuck"
 **Solutions:**
@@ -168,7 +168,7 @@ python -c "from faster_whisper import WhisperModel; WhisperModel('base')"
 
 ---
 
-## 🖥️ Application Issues
+##  Application Issues
 
 ### Problem: "Application won't start"
 **Solutions:**
@@ -216,7 +216,7 @@ pip install --upgrade -r requirements.txt
 
 ---
 
-## 🔐 Permission Issues
+##  Permission Issues
 
 ### Problem: "Access denied" errors
 **Windows:**
@@ -245,7 +245,7 @@ sudo apt-get install python3-xlib
 
 ---
 
-## 🐛 Common Errors
+##  Common Errors
 
 ### Error: "Could not find a version that satisfies the requirement"
 **Solution:**
@@ -281,7 +281,7 @@ brew install python-tk
 
 ---
 
-## 📊 Performance Issues
+##  Performance Issues
 
 ### Problem: "High CPU usage"
 **Solutions:**
@@ -299,7 +299,7 @@ brew install python-tk
 
 ---
 
-## 🔄 Update Issues
+##  Update Issues
 
 ### Problem: "New version doesn't work"
 **Solutions:**
@@ -323,7 +323,7 @@ pip cache purge
 
 ---
 
-## 📞 Getting Help
+##  Getting Help
 
 If you still have issues:
 
@@ -349,7 +349,7 @@ python test_setup.py
 
 ---
 
-## ✅ Verification Checklist
+##  Verification Checklist
 
 Before reporting issues, verify:
 - [ ] Python 3.8+ installed
@@ -365,5 +365,5 @@ Before reporting issues, verify:
 
 ---
 
-**Still stuck? Don't worry! Most issues are quick fixes.** 🔧
+**Still stuck? Don't worry! Most issues are quick fixes.** 
 

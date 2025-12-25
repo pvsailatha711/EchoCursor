@@ -1,10 +1,10 @@
 # EchoCursor - Quick Start Guide
 
-## 🚀 Installation (5 minutes)
+##  Installation (5 minutes)
 
 ### Step 1: Install Python
 - Download Python 3.8+ from [python.org](https://python.org)
-- ✅ **IMPORTANT**: Check "Add Python to PATH" during installation
+-  **IMPORTANT**: Check "Add Python to PATH" during installation
 
 ### Step 2: Install EchoCursor
 Open terminal/command prompt in the EchoCursor folder:
@@ -33,7 +33,7 @@ python echocursor.py
 
 ---
 
-## 🎤 First Use
+##  First Use
 
 1. **Start the application** - A window will appear
 2. **Wait for model download** (first time only, ~150MB)
@@ -43,7 +43,7 @@ python echocursor.py
 
 ---
 
-## ✨ Pro Tips
+##  Pro Tips
 
 ### Voice Commands You Can Use:
 - **"comma"** → ,
@@ -63,7 +63,7 @@ Enable in Settings, then say:
 
 ---
 
-## ⚙️ Settings
+##  Settings
 
 Click **Settings** in the main window to:
 - Change hotkey (default: `Ctrl+Shift+Space`)
@@ -74,7 +74,7 @@ Click **Settings** in the main window to:
 
 ---
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### "No module named 'pyaudio'" error
 **Windows:**
@@ -112,7 +112,7 @@ pip install pyaudio
 
 ---
 
-## 🌟 Best Practices
+##  Best Practices
 
 1. **Speak clearly** with natural pauses
 2. **Use voice commands** for formatting
@@ -122,7 +122,7 @@ pip install pyaudio
 
 ---
 
-## 📧 Support
+##  Support
 
 Having issues? Check:
 - Main README.md for full documentation
@@ -131,5 +131,5 @@ Having issues? Check:
 
 ---
 
-**Enjoy EchoCursor! 🎤✨**
+**Enjoy EchoCursor! **
 
